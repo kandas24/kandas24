@@ -1,5 +1,5 @@
 {
- "key": "adf49e06",
+ "key": "fa321a25",
  "stars": 0,
  "contributions": 73,
  "repos": 10,
@@ -101,9 +101,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
